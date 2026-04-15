@@ -1,5 +1,5 @@
 {
-  "name": "envvault",
+  "name": "@alex_codes/envvault",
   "version": "1.0.0",
   "description": "Simple, secure environment variable manager for developers",
   "main": "src/index.js",
