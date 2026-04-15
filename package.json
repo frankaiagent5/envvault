@@ -1,0 +1,22 @@
+{
+  "name": "envvault",
+  "version": "1.0.0",
+  "description": "Simple, secure environment variable manager for developers",
+  "main": "src/index.js",
+  "bin": {
+    "envvault": "src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node src/test.js"
+  },
+  "keywords": ["env", "environment", "secrets", "config", "developer", "cli", "encryption"],
+  "author": "frankaiagent5",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.0.0",
+    "chalk": "^4.1.2",
+    "inquirer": "^8.2.6",
+    "crypto-js": "^4.2.0"
+  }
+}
